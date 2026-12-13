@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kasir - Toko Sembako</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="kasir">
+<header><span class="logo">Toko Sembako Berkah</span><nav aria-label="Menu utama"><a href="index.html">Beranda</a><a href="kasir.html" class="aktif" aria-current="page">Kasir</a><a href="produk.html">Produk &amp; Stok</a><a href="laporan.html">Riwayat</a></nav></header>
+<main>
+<h1>Kasir</h1>
+<div id="pesan" class="pesan" role="status"></div>
+<div class="kasir">
+<div><input id="cari" type="search" aria-label="Cari produk" placeholder="Cari barang, lalu tekan Enter" autofocus><div id="filter" class="aksi" aria-label="Filter kategori"></div><div id="rak" class="rak"></div></div>
+<section class="nota"><h2>Nota belanja</h2><table><tbody id="kbody"></tbody></table>
+<div class="total">Total<b id="total">Rp 0</b></div>
+<label for="uang">Uang diterima (Rp)</label><input id="uang" type="number" min="0">
+<div class="aksi" id="cepat"><button type="button" class="garis" data-u="pas">Uang pas</button><button type="button" class="garis" data-u="20000">20.000</button><button type="button" class="garis" data-u="50000">50.000</button><button type="button" class="garis" data-u="100000">100.000</button></div>
+<div class="total">Kembalian<b id="kembali">Rp 0</b></div>
+<button id="bayar" type="button" class="lebar">Bayar</button></section></div>
+</main>
+<footer>Prototype, data tersimpan di browser ini</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

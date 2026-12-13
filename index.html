@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toko Sembako</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="dashboard">
+<header><span class="logo">Toko Sembako Berkah</span><nav aria-label="Menu utama"><a href="index.html" class="aktif" aria-current="page">Beranda</a><a href="kasir.html">Kasir</a><a href="produk.html">Produk &amp; Stok</a><a href="laporan.html">Riwayat</a></nav></header>
+<main>
+<h1>Ringkasan hari ini</h1>
+<div id="pesan" class="pesan" role="status"></div>
+<div class="dua">
+<section class="utama"><p>Penjualan hari ini</p><b class="besar" id="s-omzet">Rp 0</b><p><span id="s-trx">0</span> transaksi</p>
+<a class="tombol kuning" href="kasir.html">Buka kasir</a></section>
+<section><h2>Perlu dibeli lagi</h2><table><thead><tr><th>Produk</th><th>Sisa</th></tr></thead><tbody id="s-tipis"></tbody></table>
+<p><span id="s-produk">0</span> jenis produk, <span id="s-stok">0</span> unit di gudang. <a href="produk.html">Tambah stok</a></p></section></div>
+</main>
+<footer>Prototype, data tersimpan di browser ini</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Produk & Stok - Toko Sembako</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="produk">
+<header><span class="logo">Toko Sembako Berkah</span><nav aria-label="Menu utama"><a href="index.html">Beranda</a><a href="kasir.html">Kasir</a><a href="produk.html" class="aktif" aria-current="page">Produk &amp; Stok</a><a href="laporan.html">Riwayat</a></nav></header>
+<main>
+<h1>Produk & Stok</h1>
+<div id="pesan" class="pesan" role="status"></div>
+<div class="kelola">
+<section><input id="cari" type="search" aria-label="Cari produk" placeholder="Cari nama atau kategori">
+<table><thead><tr><th>Nama</th><th>Kategori</th><th>Harga</th><th>Stok</th><th>Aksi</th></tr></thead><tbody id="tbody"></tbody></table></section>
+<section class="samping"><h2 id="judulForm">Tambah produk</h2><form id="fProduk" novalidate><input type="hidden" id="id">
+<label for="nama">Nama produk</label><input id="nama" placeholder="mis. Beras 5 kg"><p class="err" id="e-nama"></p>
+<label for="kategori">Kategori</label><select id="kategori"><option value="">Pilih kategori</option><option>Beras</option><option>Minyak</option><option>Gula</option><option>Telur</option><option>Mie</option><option>Tepung</option><option>Lainnya</option></select><p class="err" id="e-kategori"></p>
+<label for="harga">Harga satuan (Rp)</label><input id="harga" type="number" min="1"><p class="err" id="e-harga"></p>
+<label for="stok">Stok</label><input id="stok" type="number" min="0"><p class="err" id="e-stok"></p>
+<div class="aksi"><button type="submit">Simpan</button><button type="reset" class="garis" id="batal">Batal</button></div></form></section></div>
+</main>
+<footer>Prototype, data tersimpan di browser ini</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
